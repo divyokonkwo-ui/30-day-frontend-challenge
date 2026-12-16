@@ -1,0 +1,18 @@
+body {
+    background-color: #faf6f0;
+}
+h1,h2,h3 {
+    color: #722f37;;
+}
+p{
+    color: #94651e;
+}
+.card {
+    background-color: white;
+}
+#main-title {
+    text-transform: uppercase;
+}
+nav a {
+    text-decoration: none;
+}
