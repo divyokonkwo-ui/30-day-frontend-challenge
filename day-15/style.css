@@ -1,0 +1,71 @@
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.practice {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100px;
+    background-color: lightgrey;
+}
+.box {
+    width: 60px;
+    padding: 20px;
+    text-align: center;
+}
+.box1 {
+    background-color: pink;
+}
+.box2 {
+    background-color: skyblue;
+}
+.box3 {
+    background-color: lightgreen;
+}
+.box4 {
+    background-color: orange;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #14213d;
+    color: white;
+    padding: 15px 25px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+.services {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.service-card {
+    flex: 1 1 250px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 4px solid #c9a227;
+}
+#services {
+    padding: 25px;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: #e9edf5;
+    color: #14213d;
+    text-align: center;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
