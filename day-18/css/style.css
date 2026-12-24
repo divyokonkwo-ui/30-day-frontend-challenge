@@ -1,0 +1,175 @@
+/* CSS variables */
+:root {
+    --primary-color: #14213d;
+    --accent-color: #c9a227;
+    --button-text: #ffffff;
+    --radius: 8px;
+    --transition-speed: 0.3s;
+    --text: #1a1a1a;
+    --bg: rgb(244, 247, 251);
+    --font-main: "poppins", sans-serif;
+}
+
+body {
+    color: var(--text);
+    background-color: var(--bg);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+h1,h2,h3 {
+    color: #17365D;
+    font-family: "playfair display",serif;
+}
+h1 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+}
+h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+p{
+    color: #1A1A1A;
+}
+.card {
+    background-color: white;
+}
+#main-title {
+    text-transform: uppercase;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.1rem;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+section, .card {
+    background-color: white;
+    padding: 1.5rem;
+    margin: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #b8860b;
+}
+header {
+    background-color: #17365D;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    background-image: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+}
+header h1, header p {
+    color: white;
+}
+* {
+    box-sizing: border-box;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #0b2a6b;
+    padding: 15px;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0b2a6b;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+.gallery img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.gallery img.featured {
+    grid-column: span 1;
+    object-fit: contain;
+    object-position: center;
+}
+.gallery-nav a {
+    color: #1a2b49;
+    font-weight: bold;
+}
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery img {
+        max-height: 350px;
+    }
+
+    .gallery img.featured {
+        grid-column: span 2;
+    }
+}
+/* Button styling */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--button-text);
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    transition: background-color var(--transition-speed) ease,
+                transform var(--transition-speed) ease;
+}
+
+/* Hover state */
+.btn:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* Keyboard focus */
+.btn:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+/* Active state */
+.btn:active {
+    transform: scale(0.95);
+}
+/* Card transition */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
